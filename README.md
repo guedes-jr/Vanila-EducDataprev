@@ -76,15 +76,27 @@ A rotina personalizada criada pelo usuario fica salva no navegador, em `localSto
 
 ## Publicar no GitHub Pages
 
-Este projeto pode ser publicado como site estatico:
+Este projeto pode ser publicado como site estatico pelo workflow em `.github/workflows/pages.yml`:
 
 1. Suba o repositorio no GitHub.
 2. Abra `Settings > Pages`.
-3. Em `Build and deployment`, selecione `Deploy from a branch`.
-4. Escolha a branch principal e a pasta `/root`.
-5. Salve e aguarde a URL ser gerada.
+3. Em `Build and deployment`, selecione `GitHub Actions`.
+4. Faca push na branch `main`.
+5. Abra a aba `Actions` e acompanhe o workflow `Deploy GitHub Pages`.
 
 O arquivo `.nojekyll` foi incluido para evitar processamento automatico pelo Jekyll.
+
+### Erro comum no deploy
+
+Se aparecer `Error: Deployment failed, try again later` no passo `actions/deploy-pages`, confira:
+
+- Em `Settings > Pages`, a origem precisa estar como `GitHub Actions`.
+- O workflow usado deve estar na branch `main`.
+- O job precisa das permissoes `pages: write` e `id-token: write`.
+- O artifact precisa ser enviado antes do deploy com `actions/upload-pages-artifact`.
+- Se houver outro workflow antigo de Pages no repositorio, desative ou remova para evitar deploys concorrentes.
+
+O aviso sobre `punycode` e apenas um `DeprecationWarning` do Node usado por alguma dependencia da action; ele nao costuma ser a causa da falha.
 
 ## Aviso
 
