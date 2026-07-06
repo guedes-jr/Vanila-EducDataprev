@@ -1,0 +1,62 @@
+{
+  "days": [
+    "Segunda",
+    "Terca",
+    "Quarta",
+    "Quinta",
+    "Sexta",
+    "Sabado",
+    "Domingo"
+  ],
+  "activityTypes": [
+    "Leitura",
+    "Revisao",
+    "Questoes",
+    "Simulado",
+    "Resumo"
+  ],
+  "starterRoutine": [
+    {
+      "day": "Segunda",
+      "subjectId": "portugues",
+      "type": "Leitura",
+      "minutes": 60,
+      "goal": "Interpretacao, coesao e reescrita"
+    },
+    {
+      "day": "Terca",
+      "subjectId": "desenvolvimento",
+      "type": "Questoes",
+      "minutes": 90,
+      "goal": "APIs, testes, arquitetura e conceitos FGV"
+    },
+    {
+      "day": "Quarta",
+      "subjectId": "banco",
+      "type": "Leitura",
+      "minutes": 75,
+      "goal": "Modelagem, SQL, normalizacao e transacoes"
+    },
+    {
+      "day": "Quinta",
+      "subjectId": "seguranca",
+      "type": "Revisao",
+      "minutes": 75,
+      "goal": "OWASP, riscos, autenticacao e incidentes"
+    },
+    {
+      "day": "Sexta",
+      "subjectId": "raciocinio",
+      "type": "Questoes",
+      "minutes": 60,
+      "goal": "Logica proposicional e problemas aritmeticos"
+    },
+    {
+      "day": "Sabado",
+      "subjectId": "simulado",
+      "type": "Simulado",
+      "minutes": 120,
+      "goal": "Resolver bloco cronometrado e revisar erros"
+    }
+  ]
+}

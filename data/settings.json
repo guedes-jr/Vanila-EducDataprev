@@ -1,0 +1,9 @@
+{
+  "defaultFocusMinutes": 25,
+  "storageKeys": {
+    "done": "dataprev.done",
+    "bookmarks": "dataprev.bookmarks",
+    "theme": "dataprev.theme",
+    "studyPlan": "dataprev.studyPlan"
+  }
+}

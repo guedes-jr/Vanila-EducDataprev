@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dataprev Study Desk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Disciplinas">
+        <div class="brand">
+          <div class="brand-mark">D</div>
+          <div>
+            <strong>Dataprev</strong>
+            <span>Study Desk</span>
+          </div>
+        </div>
+
+        <label class="search-box">
+          <span>Buscar</span>
+          <input id="searchInput" type="search" placeholder="Tema, conceito, FGV...">
+        </label>
+
+        <nav id="subjectList" class="subject-list"></nav>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <button id="menuToggle" class="icon-button mobile-only" aria-label="Abrir disciplinas">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="headline">
+            <p>Perfil 3 - Desenvolvimento de Software</p>
+            <h1 id="subjectTitle">Preparacao Dataprev 2026</h1>
+          </div>
+          <div class="topbar-actions">
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Alternar tema escuro" aria-pressed="false">
+              <span class="theme-icon theme-icon-light">☀</span>
+              <span class="theme-icon theme-icon-dark">☾</span>
+            </button>
+            <div class="study-streak">
+              <span id="completedCount">0</span>
+              <small>topicos concluidos</small>
+            </div>
+          </div>
+        </header>
+
+        <section class="dashboard">
+          <div class="metric">
+            <span>Disciplina</span>
+            <strong id="activeSubject">-</strong>
+          </div>
+          <div class="metric">
+            <span>Topicos</span>
+            <strong id="topicCount">0</strong>
+          </div>
+          <div class="metric timer-panel">
+            <span>Foco</span>
+            <strong id="timerDisplay">25:00</strong>
+            <div class="timer-actions">
+              <button id="timerToggle" class="small-button">Iniciar</button>
+              <button id="timerReset" class="small-button ghost">Zerar</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="mode-switch" aria-label="Areas do aplicativo">
+          <button class="mode-button is-active" data-mode="study" type="button">Estudo</button>
+          <button class="mode-button" data-mode="planner" type="button">Planejamento</button>
+        </section>
+
+        <section id="plannerSection" class="planner-section" hidden>
+          <div class="planner-header">
+            <div>
+              <h2>Rotina de estudos</h2>
+              <p>Monte a semana, acompanhe carga horaria e marque o que ja foi feito.</p>
+            </div>
+            <button id="loadStarterRoutine" class="small-button" type="button">Carregar modelo</button>
+          </div>
+
+          <div class="planner-stats">
+            <div class="metric">
+              <span>Planejado</span>
+              <strong id="plannedMinutes">0h</strong>
+            </div>
+            <div class="metric">
+              <span>Concluido</span>
+              <strong id="completedSessions">0</strong>
+            </div>
+            <div class="metric">
+              <span>Pendente</span>
+              <strong id="pendingSessions">0</strong>
+            </div>
+          </div>
+
+          <form id="planForm" class="plan-form">
+            <label>
+              <span>Dia</span>
+              <select id="planDay" required></select>
+            </label>
+            <label>
+              <span>Disciplina</span>
+              <select id="planSubject" required></select>
+            </label>
+            <label>
+              <span>Atividade</span>
+              <select id="planType" required></select>
+            </label>
+            <label>
+              <span>Minutos</span>
+              <input id="planMinutes" type="number" min="15" step="15" value="60" required>
+            </label>
+            <label class="plan-goal">
+              <span>Objetivo</span>
+              <input id="planGoal" type="text" placeholder="Ex.: resolver 30 questoes de SQL" required>
+            </label>
+            <button class="small-button" type="submit">Adicionar</button>
+          </form>
+
+          <div id="planBoard" class="plan-board"></div>
+        </section>
+
+        <section id="studySection" class="study-layout">
+          <aside class="topic-panel" aria-label="Topicos da disciplina">
+            <div class="panel-heading">
+              <h2>Roteiro</h2>
+              <button id="markRead" class="small-button">Concluir</button>
+            </div>
+            <div id="topicList" class="topic-list"></div>
+          </aside>
+
+          <article class="reader">
+            <div class="reader-toolbar">
+              <div class="tabs" role="tablist" aria-label="Modo de leitura">
+                <button class="tab is-active" data-view="content">Conteudo</button>
+                <button class="tab" data-view="review">Revisao</button>
+                <button class="tab" data-view="questions">Questoes</button>
+              </div>
+              <button id="bookmarkButton" class="bookmark-button" aria-pressed="false">Salvar</button>
+            </div>
+
+            <div id="emptyState" class="empty-state" hidden>
+              <h2>Nenhum resultado encontrado</h2>
+              <p>Tente buscar por outro termo ou selecione uma disciplina na lateral.</p>
+            </div>
+
+            <div id="readerContent" class="reader-content"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="./assets/js/app.js"></script>
+  </body>
+</html>

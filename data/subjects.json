@@ -1,0 +1,90 @@
+{
+  "profile": "Perfil 3 - Desenvolvimento de Software",
+  "title": "Preparacao Dataprev 2026",
+  "subjects": [
+    {
+      "id": "portugues",
+      "title": "Lingua Portuguesa",
+      "file": "materials/DATAPREV_2026_Lingua_Portuguesa_FGV_Versao_Ampliada.md",
+      "color": "#0f766e"
+    },
+    {
+      "id": "ingles",
+      "title": "Lingua Inglesa",
+      "file": "materials/DATAPREV_2026_Lingua_Inglesa_FGV_Versao_Ampliada.md",
+      "color": "#2563eb"
+    },
+    {
+      "id": "raciocinio",
+      "title": "Raciocinio Logico",
+      "file": "materials/DATAPREV_2026_Raciocinio_Logico_FGV_Versao_Ampliada.md",
+      "color": "#d9466f"
+    },
+    {
+      "id": "desenvolvimento",
+      "title": "Desenvolvimento de Sistemas",
+      "file": "materials/DATAPREV_2026_Desenvolvimento_de_Sistemas_FGV_Versao_Ampliada.md",
+      "color": "#7c3aed"
+    },
+    {
+      "id": "banco",
+      "title": "Banco de Dados",
+      "file": "materials/DATAPREV_2026_Banco_de_Dados_FGV_Versao_Ampliada.md",
+      "color": "#ea580c"
+    },
+    {
+      "id": "bi",
+      "title": "Business Intelligence",
+      "file": "materials/DATAPREV_2026_Business_Intelligence_FGV_Versao_Ampliada.md",
+      "color": "#0891b2"
+    },
+    {
+      "id": "seguranca",
+      "title": "Seguranca da Informacao",
+      "file": "materials/DATAPREV_2026_Seguranca_da_Informacao_FGV_Versao_Ampliada.md",
+      "color": "#be123c"
+    },
+    {
+      "id": "legislacao",
+      "title": "Legislacao, Seguranca e LGPD",
+      "file": "materials/DATAPREV_2026_Legislacao_Seguranca_Informacao_Protecao_Dados_FGV_Versao_Ampliada.md",
+      "color": "#4d7c0f"
+    },
+    {
+      "id": "gestao",
+      "title": "Gestao e Governanca de TI",
+      "file": "materials/DATAPREV_2026_Gestao_Governanca_TI_FGV_Versao_Ampliada.md",
+      "color": "#9333ea"
+    },
+    {
+      "id": "atualidades",
+      "title": "Atualidades e IA",
+      "file": "materials/DATAPREV_2026_Atualidades_e_Inteligencia_Artificial_FGV_Versao_Ampliada.md",
+      "color": "#0d9488"
+    },
+    {
+      "id": "cronograma",
+      "title": "Cronograma de Estudos",
+      "file": "materials/DATAPREV_2026_Cronograma_de_Estudos_ate_a_Prova.md",
+      "color": "#0f172a"
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist de Revisao",
+      "file": "materials/DATAPREV_2026_Checklist_Revisao_Pontos_Mais_Cobrados.md",
+      "color": "#ca8a04"
+    },
+    {
+      "id": "vespera",
+      "title": "Resumo Final de Vespera",
+      "file": "materials/DATAPREV_2026_Resumo_Final_de_Vespera.md",
+      "color": "#dc2626"
+    },
+    {
+      "id": "simulado",
+      "title": "Simulado Geral FGV",
+      "file": "materials/DATAPREV_2026_Simulado_Geral_Estilo_FGV.md",
+      "color": "#0284c7"
+    }
+  ]
+}
